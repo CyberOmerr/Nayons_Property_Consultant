@@ -1,334 +1,233 @@
-# Property Consultants - Real Estate Web Application
+Nayons Property Consultants - Real Estate Web Application
+A modern, AI-powered real estate consultancy platform built with Next.js, featuring luxury property listings, AI assistants, and comprehensive admin tools.
 
-A modern, AI-powered real estate consultancy web application built with Next.js, featuring property listings, AI chatbots, voice assistants, and comprehensive admin dashboard.
+🏠 Overview
+Premium real estate consultancy specializing in Lahore, Pakistan, serving buyers, investors, and overseas clients with a sophisticated black and gold design theme.
 
-## 🏠 Project Overview
+✨ Key Features
+🌐 Public Website
+Modern Design - Black (#000000) + Gold (#FFD700) luxury theme
 
-**Property Consultants** is a premium real estate consultancy platform specializing in Lahore, Pakistan, with a focus on serving buyers, investors, and overseas clients. The application features a modern corporate design with black and gold color scheme, emphasizing luxury and professionalism.
+Property Listings - Search, filter, and detailed property pages
 
-### Key Features
+AI Assistance - 24/7 chatbot and voice bot support
 
-- **Modern Corporate Design**: Black (#000000) + Gold (#FFD700) theme with luxury touches
-- **Comprehensive Property Listings**: Search, filter, and browse properties with detailed information
-- **AI-Powered Assistance**: Chatbot and voice bot integration for 24/7 support
-- **Admin Dashboard**: Complete property and lead management system
-- **Multi-language Support**: Ready for English, Urdu, and Arabic
-- **Mobile Responsive**: Optimized for all devices
-- **SEO Optimized**: Built with Next.js for excellent performance
+Multi-language - English, Urdu, and Arabic support
 
-## 🚀 Tech Stack
+Mobile Responsive - Optimized for all devices
 
-### Frontend
-- **Next.js 14** - React framework with App Router
-- **TailwindCSS** - Utility-first CSS framework
-- **Framer Motion** - Animation library
-- **React Icons** - Icon library
-- **React Hook Form** - Form handling
-- **React Query** - Data fetching and caching
+⚡ Admin Dashboard
+Property Management - Add, edit, delete listings
 
-### Backend
-- **Node.js** - Runtime environment
-- **Express.js** - Web framework
-- **MongoDB** - Database
-- **Mongoose** - ODM for MongoDB
-- **JWT** - Authentication
-- **Multer** - File upload handling
+Lead Management - Track inquiries and appointments
 
-### AI & Integrations
-- **Dialogflow** - AI chatbot
-- **Twilio** - Voice bot and SMS
-- **Google Calendar API** - Appointment scheduling
-- **AWS S3/Cloudinary** - File storage
+Analytics - Performance insights and conversion tracking
 
-### Deployment
-- **Vercel** - Frontend hosting
-- **DigitalOcean/AWS** - Backend hosting
-- **MongoDB Atlas** - Database hosting
+User Management - Admin accounts and permissions
 
-## 📁 Project Structure
+🤖 AI Integration
+Chatbot - Website and WhatsApp integration
 
-```
-property-consultants/
-├── src/
-│   ├── app/                    # Next.js App Router
-│   │   ├── admin/             # Admin dashboard pages
-│   │   ├── about/             # About page
-│   │   ├── blog/              # Blog/news page
-│   │   ├── contact/           # Contact page
-│   │   ├── faq/               # FAQ page
-│   │   ├── properties/        # Property pages
-│   │   ├── services/          # Services page
-│   │   ├── testimonials/      # Testimonials page
-│   │   ├── globals.css        # Global styles
-│   │   ├── layout.js          # Root layout
-│   │   └── page.js            # Home page
-│   └── components/            # Reusable components
-│       ├── Navbar.js          # Navigation component
-│       ├── Hero.js            # Hero section
-│       ├── Services.js        # Services section
-│       ├── PropertyListings.js # Property listings
-│       ├── About.js           # About section
-│       ├── Contact.js         # Contact section
-│       ├── Footer.js          # Footer component
-│       ├── Chatbot.js         # AI chatbot
-│       └── VoiceAssistant.js  # Voice assistant
-├── server/                    # Backend server
-│   ├── routes/               # API routes
-│   ├── services/             # Business logic
-│   ├── middleware/           # Express middleware
-│   ├── utils/                # Utility functions
-│   └── index.js              # Server entry point
-├── public/                   # Static assets
-├── tailwind.config.js        # Tailwind configuration
-├── next.config.js            # Next.js configuration
-└── package.json              # Dependencies
-```
+Voice Bot - Phone call automation
 
-## 🛠️ Installation & Setup
+Appointment Booking - Google Calendar sync
 
-### Prerequisites
+Lead Capture - Automated lead collection
 
-- Node.js 18+ 
-- npm or yarn
-- MongoDB (local or Atlas)
-- Git
+🛠 Tech Stack
+Frontend
+Next.js 14 - React framework with App Router
 
-### 1. Clone the Repository
+TailwindCSS - Utility-first styling
 
-```bash
+Framer Motion - Smooth animations
+
+React Icons - Comprehensive icon library
+
+Backend
+Node.js & Express - Server runtime and framework
+
+MongoDB - Database with Mongoose ODM
+
+JWT - Secure authentication
+
+Multer - File upload handling
+
+AI & Services
+Dialogflow - AI chatbot platform
+
+Twilio - Voice and SMS integration
+
+Google Calendar API - Appointment management
+
+AWS S3/Cloudinary - Media storage
+
+🚀 Quick Start
+Prerequisites
+Node.js 18+
+
+MongoDB (local or Atlas)
+
+Git
+
+Installation
+Clone Repository
+
+bash
 git clone <repository-url>
 cd property-consultants
-```
+Install Dependencies
 
-### 2. Install Dependencies
-
-```bash
-# Install frontend dependencies
+bash
+# Frontend
 npm install
 
-# Install backend dependencies
-cd server
-npm install
-cd ..
-```
+# Backend
+cd server && npm install && cd ..
+Environment Setup
 
-### 3. Environment Setup
+Create .env.local (frontend):
 
-Create environment files:
-
-**Frontend (.env.local):**
-```env
+env
 NEXT_PUBLIC_API_URL=http://localhost:5000
-NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=your_google_maps_api_key
-```
+NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=your_key
+Create server/.env (backend):
 
-**Backend (server/.env):**
-```env
+env
 PORT=5000
 MONGODB_URI=mongodb://localhost:27017/property-consultants
 JWT_SECRET=your_jwt_secret
-FRONTEND_URL=http://localhost:3000
+Run Application
 
-# AI Services
-DIALOGFLOW_PROJECT_ID=your_dialogflow_project_id
-DIALOGFLOW_PRIVATE_KEY=your_dialogflow_private_key
-DIALOGFLOW_CLIENT_EMAIL=your_dialogflow_client_email
+bash
+# Start backend (terminal 1)
+cd server && npm run dev
 
-# Twilio
-TWILIO_ACCOUNT_SID=your_twilio_account_sid
-TWILIO_AUTH_TOKEN=your_twilio_auth_token
-TWILIO_PHONE_NUMBER=your_twilio_phone_number
-
-# Google Calendar
-GOOGLE_CALENDAR_CLIENT_ID=your_google_client_id
-GOOGLE_CALENDAR_CLIENT_SECRET=your_google_client_secret
-
-# File Storage
-AWS_ACCESS_KEY_ID=your_aws_access_key
-AWS_SECRET_ACCESS_KEY=your_aws_secret_key
-AWS_BUCKET_NAME=your_s3_bucket_name
-```
-
-### 4. Database Setup
-
-```bash
-# Start MongoDB (if running locally)
-mongod
-
-# Or use MongoDB Atlas cloud database
-# Update MONGODB_URI in server/.env
-```
-
-### 5. Run the Application
-
-```bash
-# Start backend server
-cd server
+# Start frontend (terminal 2)
 npm run dev
+Access Points:
 
-# In a new terminal, start frontend
-npm run dev
-```
+Frontend: http://localhost:3000
 
-The application will be available at:
-- Frontend: http://localhost:3000
-- Backend API: http://localhost:5000
+Backend API: http://localhost:5000
 
-## 🎨 Design System
+📁 Project Structure
+text
+property-consultants/
+├── src/app/                 # Next.js App Router
+│   ├── admin/              # Dashboard pages
+│   ├── properties/         # Property listings
+│   ├── about/              # Company info
+│   └── ...[other pages]
+├── src/components/         # Reusable components
+│   ├── Navbar.js
+│   ├── PropertyListings.js
+│   ├── Chatbot.js
+│   └── ...[other components]
+├── server/                 # Backend API
+│   ├── routes/            # API endpoints
+│   ├── middleware/        # Authentication
+│   └── services/          # Business logic
+└── public/                # Static assets
+🎨 Design System
+Colors
+Primary: Gold (#FFD700)
 
-### Color Palette
-- **Primary Gold**: #FFD700
-- **Dark Black**: #000000
-- **Accent Colors**: Various shades of gold and black
-- **Neutral Grays**: For text and backgrounds
+Background: Black (#000000)
 
-### Typography
-- **Headings**: Playfair Display (serif)
-- **Body Text**: Inter (sans-serif)
+Text: White/light gray variants
 
-### Components
-- **Buttons**: Primary, secondary, outline variants
-- **Cards**: Consistent shadow and border radius
-- **Forms**: Styled inputs with focus states
-- **Navigation**: Responsive with mobile menu
+Typography
+Headings: Playfair Display (serif)
 
-## 📱 Features Overview
+Body: Inter (sans-serif)
 
-### Public Website
-- **Home Page**: Hero section, featured listings, CTA
-- **About Us**: Mission, team, company information
-- **Services**: Buying, selling, investment consultancy
-- **Properties**: Search, filter, detailed property pages
-- **Contact**: Forms, WhatsApp, phone/email
-- **Blog/News**: Market updates and SEO content
-- **FAQ**: Common questions and answers
-- **Testimonials**: Client reviews and success stories
+Components
+Consistent button styles and hover effects
 
-### Admin Dashboard
-- **Property Management**: Add, edit, delete listings
-- **Lead Management**: View inquiries and appointments
-- **Analytics**: Track views, searches, and conversions
-- **User Management**: Admin accounts and permissions
+Card components with uniform shadows
 
-### AI Features
-- **Chatbot**: Website and WhatsApp integration
-- **Voice Bot**: Phone call integration
-- **Appointment Booking**: Google Calendar sync
-- **Lead Capture**: Automatic lead collection
+Responsive navigation with mobile menu
 
-## 🚀 Deployment
+📱 Core Pages
+Public Website
+Home - Hero, featured properties, services
 
-### Frontend (Vercel)
-1. Connect your GitHub repository to Vercel
-2. Set environment variables in Vercel dashboard
-3. Deploy automatically on push to main branch
+Properties - Searchable listings with filters
 
-### Backend (DigitalOcean/AWS)
-1. Create a server instance
-2. Install Node.js and PM2
-3. Clone repository and install dependencies
-4. Set up environment variables
-5. Start application with PM2
+About - Company mission and team
 
-### Database (MongoDB Atlas)
-1. Create MongoDB Atlas account
-2. Create cluster and database
-3. Set up user and network access
-4. Update connection string in environment variables
+Services - Buying, selling, investment consulting
 
-## 🔧 Development
+Contact - Multiple contact methods
 
-### Available Scripts
+Admin Features
+Dashboard - Analytics and overview
 
-```bash
+Properties - CRUD operations
+
+Leads - Inquiry management
+
+Settings - System configuration
+
+🚀 Deployment
+Frontend (Vercel)
+Connect GitHub repo to Vercel
+
+Configure environment variables
+
+Auto-deploy on main branch commits
+
+Backend (DigitalOcean/AWS)
+Create server instance
+
+Install Node.js and PM2
+
+Deploy code and set environment variables
+
+Database (MongoDB Atlas)
+Create cloud cluster
+
+Configure access and connection string
+
+Update environment variables
+
+🔧 Development
+Available Scripts
+bash
 # Frontend
-npm run dev          # Start development server
-npm run build        # Build for production
-npm run start        # Start production server
-npm run lint         # Run ESLint
+npm run dev          # Development server
+npm run build        # Production build
+npm run start        # Production server
 
 # Backend
 cd server
-npm run dev          # Start with nodemon
-npm start            # Start production server
-npm test             # Run tests
-```
+npm run dev          # Development with nodemon
+npm start            # Production server
+Code Standards
+ESLint for code quality
 
-### Code Style
-- ESLint configuration for consistent code style
-- Prettier for code formatting
-- Component-based architecture
-- Custom hooks for reusable logic
+Prettier for formatting
 
-## 📊 Performance
+Component-based architecture
 
-- **Lighthouse Score**: 90+ across all metrics
-- **Core Web Vitals**: Optimized for speed and user experience
-- **Image Optimization**: Next.js automatic image optimization
-- **Code Splitting**: Automatic route-based code splitting
-- **Caching**: React Query for efficient data caching
+Custom hooks for reusability
 
-## 🔒 Security
+📊 Performance & Security
+Performance
+Lighthouse score 90+
 
-- **JWT Authentication**: Secure admin access
-- **Input Validation**: Server-side validation
-- **Rate Limiting**: API rate limiting
-- **CORS Configuration**: Proper cross-origin setup
-- **Environment Variables**: Sensitive data protection
+Optimized Core Web Vitals
 
-## 📈 Analytics & Monitoring
+Automatic image optimization
 
-- **Google Analytics**: User behavior tracking
-- **Error Monitoring**: Sentry integration
-- **Performance Monitoring**: Real-time performance metrics
-- **Lead Tracking**: Conversion funnel analysis
+Efficient code splitting
 
-## 🤝 Contributing
+Security
+JWT authentication
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
+Input validation and sanitization
 
-## 📄 License
+Rate limiting on APIs
 
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🆘 Support
-
-For support and questions:
-- Email: support@propertyconsultants.pk
-- Phone: +92 300 123 4567
-- WhatsApp: +92 300 123 4567
-
-## 🗺️ Roadmap
-
-### Phase 1 ✅ (Completed)
-- Core website with static pages
-- Dynamic property listings
-- Basic admin dashboard
-- Property details with gallery and maps
-
-### Phase 2 (In Progress)
-- AI chatbot integration
-- Voice bot with Twilio
-- Google Calendar sync
-- Lead capture automation
-
-### Phase 3 (Planned)
-- Advanced analytics dashboard
-- Blog/news system
-- PDF brochure generation
-- Multi-language support
-
-### Phase 4 (Future)
-- Mobile app development
-- AI property recommendations
-- Advanced investment insights
-- International expansion
-
----
-
-**Property Consultants** - Turning Properties into Opportunities 🏠✨#   N a y o n s _ P r o p e r t y _ C o n s u l t a n t  
- 
+CORS configuration
